@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Mascotas - Moqups</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; color: #333; }
+        table { width: 80%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #eee; }
+        .btn { padding: 5px 15px; background: #e0e0e0; border: 1px solid #999; cursor: pointer; }
+        .link-action { margin-right: 10px; color: blue; text-decoration: underline; cursor: pointer; }
+        .section-title { font-size: 24px; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+    <p><a href="#">Index del departamental 1</a></p>
+    <h1 class="section-title">Lista de mascotas</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Raza</th>
+                <th>Edad (Años)</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Firulais</td>
+                <td>Gran Perro</td>
+                <td>5</td>
+                <td><span class="link-action">Editar</span> <span class="link-action">Eliminar</span></td>
+            </tr>
+            <tr>
+                <td>Max</td>
+                <td>Gran Perro</td>
+                <td>3</td>
+                <td><span class="link-action">Editar</span> <span class="link-action">Eliminar</span></td>
+            </tr>
+            <tr>
+                <td>Toby</td>
+                <td>Pastor Aleman</td>
+                <td>2</td>
+                <td><span class="link-action">Editar</span> <span class="link-action">Eliminar</span></td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <button class="btn">Nueva</button>
+
+    <hr>
+
+    <p><a href="#">Cancelar</a></p>
+    <h2 class="section-title">Nueva mascota</h2>
+    <form>
+        <table>
+            <tr style="background:#eee"><td><strong>Campo</strong></td><td><strong>Dato</strong></td></tr>
+            <tr>
+                <td>Nombre</td>
+                <td><input type="text" placeholder="Digite nombre" style="width:90%"></td>
+            </tr>
+            <tr>
+                <td>Raza</td>
+                <td>
+                    <select style="width:95%">
+                        <option>Seleccione</option>
+                        <option>Gran Perro</option>
+                        <option>Pastor Aleman</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Edad</td>
+                <td><input type="number" value="0"></td>
+            </tr>
+            <tr>
+                <td>Observaciones</td>
+                <td><textarea placeholder="Digite observaciones" style="width:90%"></textarea></td>
+            </tr>
+        </table>
+        <br>
+        <input type="submit" class="btn" value="Guardar">
+    </form>
+
+    <hr>
+
+    <h3>Demostración de tipos de Input (Requisito PDF)</h3>
+    <form>
+        <table border="1">
+            <tr><td>Color: <input type="color"></td><td>Fecha: <input type="date"></td></tr>
+            <tr><td>Email: <input type="email"></td><td>Archivo: <input type="file"></td></tr>
+            <tr><td>Rango: <input type="range"></td><td>Búsqueda: <input type="search"></td></tr>
+        </table>
+    </form>
+
+</body>
+</html>
